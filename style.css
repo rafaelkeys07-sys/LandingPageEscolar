@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Righteous&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Righteous";
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a, #2563eb);
+}
+
+.main-div {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+form {
+    width: 100%;
+    max-width: 400px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,.2);
+    border-radius: 20px;
+    padding: 35px;
+    color: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,.3);
+}
+
+h1 {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 1rem;
+    font-weight: normal;
+    color: #dbeafe;
+    margin-bottom: 30px;
+}
+
+.caixa-formulario {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+label {
+    margin-bottom: 8px;
+    font-size: .95rem;
+}
+
+input {
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    background: rgba(255,255,255,.15);
+    color: white;
+    font-size: 1rem;
+    transition: .3s;
+}
+
+input::placeholder {
+    color: rgba(255,255,255,.7);
+}
+
+input:focus {
+    background: rgba(255,255,255,.25);
+    box-shadow: 0 0 0 3px rgba(59,130,246,.5);
+}
+
+.criar {
+    text-align: center;
+    margin: 20px 0;
+    font-size: .95rem;
+}
+
+.criar a {
+    color: #93c5fd;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.criar a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.botao {
+    display: flex;
+    justify-content: center;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: #2563eb;
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(37,99,235,.5);
+}
+
+button:active {
+    transform: scale(.98);
+}
+
+@media (max-width: 480px) {
+    form {
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    h2 {
+        font-size: .95rem;
+    }
+}
